@@ -1,0 +1,29 @@
+db.products.insertMany([
+  {
+    name: "RoadWare Car Seat Cover",
+    price: 1999,
+    category: "Accessories",
+    variants: [
+      { color: "Black", size: "Standard", stock: 25 },
+      { color: "Beige", size: "Large", stock: 10 }
+    ]
+  },
+  {
+    name: "RoadWare LED Headlight",
+    price: 3499,
+    category: "Lighting",
+    variants: [
+      { color: "White", size: "Universal", stock: 50 },
+      { color: "Blue", size: "Universal", stock: 30 }
+    ]
+  },
+  {
+    name: "RoadWare Car Floor Mat",
+    price: 1299,
+    category: "Interior",
+    variants: [
+      { color: "Black", size: "Medium", stock: 15 },
+      { color: "Gray", size: "Large", stock: 8 }
+    ]
+  }
+]);
